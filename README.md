@@ -104,19 +104,3 @@ Download/
 | **Coil (`coil-compose`)** | Caricamento e caching delle locandine degli episodi |
 | **Kotlin Coroutines & Flow** | Gestione asincrona di download, playlist e stato del player |
 | **Gradle (Kotlin DSL)** | Sistema di build Android (`minSdk 24` / Android 7.0 – `targetSdk 37`) |
-
----
-
-## Compilazione da sorgente
-
-```bash
-# Clona il repository
-git clone <url-del-repository>
-cd MLP4Vision
-
-# Esegui i test unitari locali
-./gradlew :app:testDebugUnitTest
-
-# Compila l'APK di debug
-./gradlew :app:assembleDebug
-```
