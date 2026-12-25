@@ -1,0 +1,6 @@
+{
+  "name": "MLP4Vision",
+  "description": "MLP4Vision: applicazione Android a tema My Little Pony G4 per scaricare e guardare in 1080p gli episodi della quarta generazione.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
